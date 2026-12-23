@@ -1,0 +1,8 @@
+node_modules
+dist
+backups
+*.sqlite
+.env
+.env.*.local
+/shorty
+/shorty-*

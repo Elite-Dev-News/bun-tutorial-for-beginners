@@ -1,0 +1,24 @@
+{
+  "name": "shorty",
+  "module": "src/server.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --hot src/server.ts",
+    "start": "bun src/server.ts",
+    "test": "bun test",
+    "typecheck": "bun check",
+    "backup": "bun scripts/backup.ts",
+    "build": "bun build ./src/server.ts --outdir dist --target bun",
+    "compile": "bun compile ./src/server.ts --trim --outfile shorty"
+  },
+  "dependencies": {
+    "nanoid": "^6.0.2"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  }
+}
